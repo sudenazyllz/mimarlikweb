@@ -305,3 +305,154 @@ footer
     object-fit: cover;
     display: block;
 }
+
+/* İletişim sayfası giriş bölümü */
+.iletisim-giris {
+    text-align: center;
+    padding: 120px 20px 60px;
+}
+
+.iletisim-giris h1 {
+    font-size: 60px;
+    font-weight: 400;
+    margin-bottom: 25px;
+}
+
+.iletisim-giris p {
+    font-size: 18px;
+    color: #b0b0b0;
+    line-height: 1.8;
+}
+
+/* İletişim bilgileri */
+.iletisim-bilgileri {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 50px 20px;
+}
+
+.iletisim-bilgi h3 {
+    font-size: 20px;
+    font-weight: 400;
+    margin-bottom: 15px;
+}
+
+.iletisim-bilgi p {
+    color: #b0b0b0;
+    line-height: 1.8;
+}
+
+/* İletişim form bölümü */
+.iletisim-form-bolumu {
+    max-width: 800px;
+    margin: 80px auto;
+    padding: 40px 20px;
+}
+
+.iletisim-form-bolumu h2 {
+    font-size: 36px;
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+
+.iletisim-form-bolumu > p {
+    color: #b0b0b0;
+    margin-bottom: 40px;
+    line-height: 1.8;
+}
+
+/* Form grupları */
+.form-grup {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 25px;
+}
+
+.form-grup label {
+    margin-bottom: 10px;
+    font-size: 15px;
+}
+
+.form-grup input,
+.form-grup select,
+.form-grup textarea {
+    background-color: transparent;
+    border: 1px solid #444;
+    padding: 15px;
+    color: white;
+    font-family: inherit;
+    font-size: 15px;
+    outline: none;
+}
+
+
+
+
+.form-grup input:focus,
+.form-grup select:focus,
+.form-grup textarea:focus {
+    border-color: #b0b0b0;
+}
+
+.form-grup input::placeholder,
+.form-grup textarea::placeholder {
+    color: #777;
+}
+
+.form-grup select {
+    cursor: pointer;
+}
+
+.form-grup select option {
+    background-color: #222;
+    color: white;
+}
+
+/* Form gönder butonu */
+.form-buton {
+    background-color: white;
+    color: black;
+    border: 1px solid white;
+    padding: 15px 40px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.form-buton:hover {
+    background-color: transparent;
+    color: white;
+}
+
+<!--HARİTA İÇİN-->
+.harita-bolumu{
+    max-width: 1100px;
+    margin: 80px auto;
+    padding: 20px;
+}
+
+.harita-bolumu h2{
+    font-size: 36px;
+    font-weight: 400;
+    margin-bottom: 30px;
+}
+
+.harita{
+    width: 100%;
+    height: 450px;
+    overflow: hidden;
+}
+
+.harita iframe{
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.harita-bolumu: hover iframe {
+    transform: scale(1.05);
+    filter: brightness(1);
+}
