@@ -65,26 +65,29 @@
         <h2>Biz Size Ulaşalım</h2>
         <p>Projeniz hakkında bize bilgi verin, sizinle iletişime geçelim.</p>
 
-        <form>
+        <form id="iletisimForm">
 
             <div class="form-grup">
                 <label for="ad">Adınız</label>
-                <input type="text" id="ad" name="ad" placeholder="Adınızı giriniz">
+                <input type="text" id="ad" name="ad"
+                placeholder="Adınızı giriniz" required>
             </div>
 
             <div class="form-grup">
                 <label for="email">E-posta</label>
-                <input type="email" id="email" name="email" placeholder="E-posta adresinizi giriniz">
+                <input type="email" id="email" name="email"
+                placeholder="E-posta adresinizi giriniz" required>
             </div>
 
             <div class="form-grup">
                 <label for="telefon">Telefon</label>
-                <input type="tel" id="telefon" name="telefon" placeholder="Telefon numaranızı giriniz">
+                <input type="tel" id="telefon" name="telefon"
+                placeholder="Telefon numaranızı giriniz" required>
             </div>
 
             <div class="form-grup">
                 <label for="proje-tipi">Proje Tipi</label>
-                <select id="proje-tipi" name="proje-tipi">
+                <select id="proje-tipi" name="proje-tipi" required>
                     <option value="">Proje türünü seçiniz</option>
                     <option value="konut">Konut</option>
                     <option value="ic-mekan">İç Mekan</option>
@@ -95,7 +98,8 @@
 
             <div class="form-grup">
                 <label for="mesaj">Mesajınız</label>
-                <textarea id="mesaj" name="mesaj" rows="5" placeholder="Projeniz hakkında bilgi veriniz"></textarea>
+                <textarea id="mesaj" name="mesaj" rows="5"
+                placeholder="Projeniz hakkında bilgi veriniz" required></textarea>
             </div>
 
             <button type="submit" class="form-buton">Gönder</button>
@@ -121,5 +125,6 @@
         <p>&copy; 2026 Anıl Özdemir Mimarlık. Tüm hakları saklıdır.</p>
     </footer>
 
+    <script src="script.js"></script>
 </body>
 </html>
