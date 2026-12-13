@@ -17,3 +17,6 @@ Web sitesi 9 haftalık bir geliştirme planı kapsamında oluşturulmaktadır. H
 
 ## Amaç
 Modern, estetik ve responsive bir mimarlık web sitesi oluşturmak ve HTML/CSS konularındaki bilgileri uygulamalı olarak geliştirmek.
+
+##drive anlatım linki
+https://drive.google.com/drive/folders/1nJSV9HdTBtADgbZjsE8pyED8yQofKdUD?usp=sharing
